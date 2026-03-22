@@ -1,4 +1,3 @@
-// ===== Dorm.java =====
 public class Dorm {
     private int dormId;
     private String name;
@@ -22,7 +21,7 @@ public class Dorm {
         this.facilities = facilities;
         this.licenseFile = licenseFile;
         this.owner = owner;
-        this.status = "PENDING"; // ตั้ง status เริ่มต้นเป็น PENDING ทันที
+        this.status = "PENDING";
         this.createdAt = LocalDateTime.now();
         this.updatedAt = LocalDateTime.now();
     }

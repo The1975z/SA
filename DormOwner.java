@@ -1,5 +1,4 @@
-// ===== DormOwner.java =====
-public class DormOwner extends User 
+public class DormOwner extends User
 {
 
     public DormOwner(int userId, String username, String email, String hashedPassword) {
@@ -27,13 +26,21 @@ public class DormOwner extends User
     private boolean validateInput(String name, String address, double price,
                                   String roomType, List<String> facilities,
                                   String licenseFile) {
-        if (name == null || name.isBlank())            return false;
-        if (address == null || address.isBlank())      return false;
-        if (price <= 0)                                return false;
-        if (roomType == null || roomType.isBlank())    return false;
-        if (facilities == null || facilities.isEmpty()) return false;
-        if (licenseFile == null || licenseFile.isBlank()) return false;
-        return true;
+        if (name == null || name.isBlank()) {
+            return false;
+        } else if (address == null || address.isBlank()) {
+            return false;
+        } else if (price <= 0) {
+            return false;
+        } else if (roomType == null || roomType.isBlank()) {
+            return false;
+        } else if (facilities == null || facilities.isEmpty()) {
+            return false;
+        } else if (licenseFile == null || licenseFile.isBlank()) {
+            return false;
+        } else {
+            return true;
+        }
     }
 
     // editDorm() : boolean
